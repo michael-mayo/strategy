@@ -1,0 +1,6 @@
+# Direct runtime dependencies. Pins are the versions this project was
+# developed and tested against; loosen to >= if you prefer.
+yfinance==1.5.1
+pandas==3.0.3
+numpy==2.5.0
+matplotlib==3.11.0
